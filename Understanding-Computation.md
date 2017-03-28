@@ -1,3 +1,5 @@
+http://computationbook.com/
+
 ## 2016.08.09 Week Three
 
 - Read until 103 (end of chapter 3)
