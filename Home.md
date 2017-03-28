@@ -11,6 +11,14 @@
 - Erlang
 - [The Little Schemer](https://mitpress.mit.edu/books/little-schemer)
 - [Realm of Racket](https://realmofracket.com/)
+- Projects
+  - Bluetooth
+  - Raspberry Pi
+  - Arduino
+  - AR/VR
+  - Embedded
+  - Circuits
+  - IoT
 
 # Things we've done
 
