@@ -1,6 +1,6 @@
 # Current
 
-- [Learn You a Haskell for Great Good](http://learnyouahaskell.com/)
+- [[Learn You a Haskell for Great Good]]
 
 # Ideas for future topics
 
@@ -23,8 +23,7 @@
 # Things we've done
 
 - [Nand2Tetris Part 1](http://nand2tetris.org/)
-- [Understanding Computation](http://computationbook.com/)
-  - [[Notes|Understanding Computation]]
+- [[Understanding Computation]]
 - [Papers We Love](http://paperswelove.org/)
   - 2016-11-08: [Raft](https://raft.github.io/raft.pdf)
   - 2016-11-15: Bitcoin
