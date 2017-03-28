@@ -8,9 +8,10 @@
 - [TDD Training](https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development)
 - [Domain-Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215)
 
-# Things we've already done
+# Things we've done
 
 - [Nand2Tetris Part 1](http://nand2tetris.org/)
 - [Understanding Computation](http://computationbook.com/)
 - [Papers We Love](http://paperswelove.org/)
   - [Raft](https://raft.github.io/raft.pdf)
+- Mobbing on [Advent of Code](http://adventofcode.com/2016)
