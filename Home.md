@@ -24,6 +24,7 @@
 
 - [Nand2Tetris Part 1](http://nand2tetris.org/)
 - [Understanding Computation](http://computationbook.com/)
+  - [[Notes]]
 - [Papers We Love](http://paperswelove.org/)
   - 2016-11-08: [Raft](https://raft.github.io/raft.pdf)
   - 2016-11-15: Bitcoin
