@@ -2,11 +2,15 @@
 
 - [Learn You a Haskell for Great Good](http://learnyouahaskell.com/)
 
-# Ideas for future "books"
+# Ideas for future topics
 
 - [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris)
 - [TDD Training](https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development)
 - [Domain-Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215)
+- Elixir
+- Erlang
+- [The Little Schemer](https://mitpress.mit.edu/books/little-schemer)
+- [Realm of Racket](https://realmofracket.com/)
 
 # Things we've done
 
@@ -15,3 +19,4 @@
 - [Papers We Love](http://paperswelove.org/)
   - [Raft](https://raft.github.io/raft.pdf)
 - Mobbing on [Advent of Code](http://adventofcode.com/2016)
+- [99 Bottles of OOP](https://www.sandimetz.com/99bottles/)
