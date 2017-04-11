@@ -11,6 +11,7 @@
 - Erlang
 - [The Little Schemer](https://mitpress.mit.edu/books/little-schemer)
 - [Realm of Racket](https://realmofracket.com/)
+- [Higher Order Perl](http://hop.perl.plover.com/)
 - Projects
   - Bluetooth
   - Raspberry Pi
