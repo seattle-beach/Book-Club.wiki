@@ -1,4 +1,4 @@
-Some papers/topics that might be interesting:
+# Papers/topics that might be interesting
 
 [Guetzli: Perceptually Guided JPEG Encoder](https://arxiv.org/pdf/1703.04421.pdf)
 
