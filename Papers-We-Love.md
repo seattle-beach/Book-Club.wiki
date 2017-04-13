@@ -21,3 +21,8 @@
 [Something about Differential Privacy](https://github.com/nikete/Practical-Private-Logs)
 
 [Hindley-Miller type inference](https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system)
+
+# Previous Papers
+
+- 2016-11-22: [Reflections on Trusting Trust](http://www.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf
+)
