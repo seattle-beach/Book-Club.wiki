@@ -1,4 +1,4 @@
-# Papers/topics that might be interesting
+# Ideas for the Future
 
 - [Guetzli: Perceptually Guided JPEG Encoder](https://arxiv.org/pdf/1703.04421.pdf)
 - [No Silver Bullet - Essence and Accident in Software Engineering](http://worrydream.com/refs/Brooks-NoSilverBullet.pdf)
