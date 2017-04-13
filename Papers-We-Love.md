@@ -24,5 +24,7 @@
 
 # Previous Papers
 
+- 2016-11-08: [[Raft|Papers We Love - Raft]]
+- 2016-11-15: [Bitcoin](https://bitcoin.org/bitcoin.pdf)
 - 2016-11-22: [Reflections on Trusting Trust](http://www.ece.cmu.edu/~ganger/712.fall02/papers/p761-thompson.pdf
 )
