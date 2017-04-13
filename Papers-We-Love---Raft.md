@@ -1,8 +1,8 @@
 # Raft
 
-- [https://raft.github.io/raft.pdf](In Search of an Understandable Consensus Algorithm)
-- [https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-857.pdf](Analysis of Raft Consensus)
-- [http://thesecretlivesofdata.com/raft/](The Secret Lives of Data)
+- [In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf)
+- [Analysis of Raft Consensus](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-857.pdf)
+- [The Secret Lives of Data](http://thesecretlivesofdata.com/raft/)
 
 # Distributed Computing
 
