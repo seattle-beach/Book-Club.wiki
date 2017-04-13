@@ -26,9 +26,6 @@
 
 - [Nand2Tetris Part 1](http://nand2tetris.org/)
 - [[Understanding Computation]]
-- [Papers We Love](http://paperswelove.org/)
-  - 2016-11-08: [Raft](https://raft.github.io/raft.pdf)
-  - 2016-11-15: Bitcoin
-  - 2016-11-22: Reflections on Trusting Trust
+- [[Papers We Love]]
 - Mobbing on [Advent of Code](http://adventofcode.com/2016)
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles/)
