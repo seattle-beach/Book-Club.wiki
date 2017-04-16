@@ -13,6 +13,7 @@
 - [Realm of Racket](https://realmofracket.com/)
 - [Higher Order Perl](http://hop.perl.plover.com/)
 - [[Papers We Love]]
+- [Mazes for Programmers](https://pragprog.com/book/jbmaze/mazes-for-programmers)
 - Projects
   - Bluetooth
   - Raspberry Pi
