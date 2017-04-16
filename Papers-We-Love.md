@@ -11,6 +11,7 @@
 - [AST Specialisation and Partial Evaluation for Easy High-Performance Metaprogramming](http://chrisseaton.com/rubytruffle/meta16/meta16-ruby.pdf)
 - [Something about Differential Privacy](https://github.com/nikete/Practical-Private-Logs)
 - [Hindley-Miller type inference](https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system)
+- [a collection of papers curated on lobste.rs](https://lobste.rs/s/itxtjr/papers_will_actually_make_you_better/)
 
 # Previous Papers
 
