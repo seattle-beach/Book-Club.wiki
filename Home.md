@@ -15,6 +15,8 @@
 - [[Papers We Love]]
 - [Mazes for Programmers](https://pragprog.com/book/jbmaze/mazes-for-programmers)
 - [Build Your Own Text Editor](http://viewsourcecode.org/snaptoken/kilo/)
+- [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html)
+- [500 Lines or Less](http://www.aosabook.org/en/index.html)
 - Projects
   - Bluetooth
   - Raspberry Pi
