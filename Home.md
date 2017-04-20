@@ -17,6 +17,7 @@
 - [Build Your Own Text Editor](http://viewsourcecode.org/snaptoken/kilo/)
 - [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html)
 - [500 Lines or Less](http://www.aosabook.org/en/index.html)
+- Shannon's Theory of Communication
 - Projects
   - Bluetooth
   - Raspberry Pi
