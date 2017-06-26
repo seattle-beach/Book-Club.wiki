@@ -12,6 +12,7 @@
 - [Something about Differential Privacy](https://github.com/nikete/Practical-Private-Logs)
 - [Hindley-Miller type inference](https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system)
 - [a collection of papers curated on lobste.rs](https://lobste.rs/s/itxtjr/papers_will_actually_make_you_better/)
+- [classic papers on Google Scholar](https://scholar.google.com/citations?view_op=list_classic_articles&hl=en&by=2006)
 
 # Previous Papers
 
