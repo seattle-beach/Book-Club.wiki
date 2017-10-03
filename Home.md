@@ -31,7 +31,7 @@
 
 # Things we've done
 
-- [Nand2Tetris Part 1](http://nand2tetris.org/)
+- [[Nand2Tetris Part 1]]
 - [[Understanding Computation]]
 - [[Papers We Love]]
 - Mobbing on [Advent of Code](http://adventofcode.com/2016)
