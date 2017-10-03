@@ -7,4 +7,4 @@ I went all the way through writing my own compiler, and really got a lot out of 
 
 This is also a good intro to electronics from a programming perspective. After working through the first few chapters, I think one could easily spend a few weeks studying for the HAM radio test and do pretty well. The kind of information presented here often appears in puzzles at some of the conventions I go to, so it also helped me there!
 
-~ Liz
+~ Liz Dahlstrom
