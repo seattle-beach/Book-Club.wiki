@@ -38,3 +38,4 @@
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles/)
 - [[Learn You a Haskell for Great Good]]
 - [[Domain-Driven Design Distilled]]
+- [[Turn the Ship Around]]
