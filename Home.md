@@ -1,6 +1,6 @@
 # Current
 
-[[Domain-Driven Design Distilled]]
+
 
 # Ideas for future topics
 
@@ -35,3 +35,4 @@
 - Mobbing on [Advent of Code](http://adventofcode.com/2016)
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles/)
 - [[Learn You a Haskell for Great Good]]
+- [[Domain-Driven Design Distilled]]
