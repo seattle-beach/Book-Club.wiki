@@ -29,6 +29,7 @@
 - Security
   - XSS
 - [Cryptopals crypto challenges](https://cryptopals.com/)
+- [Haskell Study Startup](https://github.com/sjsyrek/haskell-study-startup/)
 
 # Things we've done
 
