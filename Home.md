@@ -28,6 +28,7 @@
 - [Microcorruption CTF](https://microcorruption.com/login)
 - Security
   - XSS
+- [Cryptopals crypto challenges](https://cryptopals.com/)
 
 # Things we've done
 
