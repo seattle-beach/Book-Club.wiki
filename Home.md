@@ -9,7 +9,9 @@
 - Elixir
 - Erlang
 - [The Little Schemer](https://mitpress.mit.edu/books/little-schemer)
-- [Realm of Racket](https://realmofracket.com/)
+- Racket
+  - [Realm of Racket](https://realmofracket.com/)
+  - [Beautiful Racket](https://beautifulracket.com/)
 - [Higher Order Perl](http://hop.perl.plover.com/)
 - [[Papers We Love]]
 - [Mazes for Programmers](https://pragprog.com/book/jbmaze/mazes-for-programmers)
