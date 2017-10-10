@@ -32,6 +32,7 @@
   - XSS
 - [Cryptopals crypto challenges](https://cryptopals.com/)
 - [Haskell Study Startup](https://github.com/sjsyrek/haskell-study-startup/)
+- [Logic and Computation](https://cs.uwaterloo.ca/~plragde/245/index.html) using a proof assistant in Racket
 
 # Things we've done
 
