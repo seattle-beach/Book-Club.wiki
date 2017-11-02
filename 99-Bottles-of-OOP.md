@@ -8,7 +8,7 @@ I got so much out of this book! Sandi did a fantastic job of walking us through 
 
 # Notes
 
-## Discussion points for [chapter 1](https://www.sandimetz.com/99bottles/sample)
+## [Chapter 1](https://www.sandimetz.com/99bottles/sample)
 
 - Consistency
 - Duplication
