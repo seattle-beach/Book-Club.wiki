@@ -2,6 +2,17 @@
 
 [[Turn the Ship Around]]
 
+# Things we've done
+
+- [[Nand2Tetris Part 1]]
+- [[Understanding Computation]]
+- [[Papers We Love]]
+- Mobbing on [Advent of Code](http://adventofcode.com/2016)
+- [[99 Bottles of OOP]]
+- [[Learn You a Haskell for Great Good]]
+- [[Domain-Driven Design Distilled]]
+- [[Turn the Ship Around]]
+
 # Ideas for future topics
 
 - [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris)
@@ -33,14 +44,3 @@
 - [Cryptopals crypto challenges](https://cryptopals.com/)
 - [Haskell Study Startup](https://github.com/sjsyrek/haskell-study-startup/)
 - [Logic and Computation](https://cs.uwaterloo.ca/~plragde/245/index.html) using a proof assistant in Racket
-
-# Things we've done
-
-- [[Nand2Tetris Part 1]]
-- [[Understanding Computation]]
-- [[Papers We Love]]
-- Mobbing on [Advent of Code](http://adventofcode.com/2016)
-- [[99 Bottles of OOP]]
-- [[Learn You a Haskell for Great Good]]
-- [[Domain-Driven Design Distilled]]
-- [[Turn the Ship Around]]
