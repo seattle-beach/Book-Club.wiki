@@ -16,7 +16,6 @@
 # Ideas for future topics
 
 - [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris)
-- [TDD Training](https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development)
 - Elixir
 - Erlang
 - [The Little Schemer](https://mitpress.mit.edu/books/little-schemer)
@@ -26,7 +25,6 @@
 - [Higher Order Perl](http://hop.perl.plover.com/)
 - [[Papers We Love]]
 - [Mazes for Programmers](https://pragprog.com/book/jbmaze/mazes-for-programmers)
-- [Build Your Own Text Editor](http://viewsourcecode.org/snaptoken/kilo/)
 - [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html)
 - [500 Lines or Less](http://www.aosabook.org/en/index.html)
 - Shannon's Theory of Communication
@@ -38,9 +36,13 @@
   - Embedded
   - Circuits
   - IoT
-- [Microcorruption CTF](https://microcorruption.com/login)
 - Security
   - XSS
-- [Cryptopals crypto challenges](https://cryptopals.com/)
 - [Haskell Study Startup](https://github.com/sjsyrek/haskell-study-startup/)
 - [Logic and Computation](https://cs.uwaterloo.ca/~plragde/245/index.html) using a proof assistant in Racket
+- Katas (coding)
+  - [Pytudes](https://github.com/norvig/pytudes)
+  - [Cryptopals crypto challenges](https://cryptopals.com/)
+  - [Microcorruption CTF](https://microcorruption.com/login)
+  - [Build Your Own Text Editor](http://viewsourcecode.org/snaptoken/kilo/)
+  - [TDD Training](https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development)
