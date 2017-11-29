@@ -46,3 +46,4 @@
   - [Microcorruption CTF](https://microcorruption.com/login)
   - [Build Your Own Text Editor](http://viewsourcecode.org/snaptoken/kilo/)
   - [TDD Training](https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development)
+  - [Advent of Code](http://adventofcode.com/)
