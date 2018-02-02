@@ -48,3 +48,4 @@
   - [Build Your Own Text Editor](http://viewsourcecode.org/snaptoken/kilo/)
   - [TDD Training](https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development)
   - [Advent of Code](http://adventofcode.com/)
+- [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://ece.uwaterloo.ca/~dwharder/NumericalAnalysis/02Numerics/Double/paper.pdf)
