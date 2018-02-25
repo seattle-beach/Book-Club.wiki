@@ -28,6 +28,7 @@
 - [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html)
 - [500 Lines or Less](http://www.aosabook.org/en/index.html)
 - [Exercises in Programming Style](https://sdtimes.com/books/code-watch-the-best-programming-book-of-the-decade/)
+- [AVR Programming: Learning to Write Software for Hardware](https://www.amazon.com/AVR-Programming-Learning-Software-Hardware/dp/1449355781)
 - Shannon's Theory of Communication
 - Projects
   - Bluetooth
