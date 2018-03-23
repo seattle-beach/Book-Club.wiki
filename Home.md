@@ -1,6 +1,6 @@
 # Current
 
-[[Turn the Ship Around]]
+[[Radical Candor]]
 
 # Things we've done
 
@@ -52,3 +52,4 @@
 - [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://ece.uwaterloo.ca/~dwharder/NumericalAnalysis/02Numerics/Double/paper.pdf)
 - [Learning Rust With Entirely Too Many Linked Lists](http://cglab.ca/~abeinges/blah/too-many-lists/book/README.html)
 - [Problems from A Sample of Brilliance](http://fermatslibrary.com/s/a-sample-of-brilliance)
+- [Recommended books from 37Signals](https://m.signalvnoise.com/the-basecamp-mba-reading-list-5d1e35f10052)
