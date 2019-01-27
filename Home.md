@@ -53,3 +53,4 @@
 - [Learning Rust With Entirely Too Many Linked Lists](http://cglab.ca/~abeinges/blah/too-many-lists/book/README.html)
 - [Problems from A Sample of Brilliance](http://fermatslibrary.com/s/a-sample-of-brilliance)
 - [Recommended books from 37Signals](https://m.signalvnoise.com/the-basecamp-mba-reading-list-5d1e35f10052)
+- [How to Design Programs](http://www.htdp.org/)
