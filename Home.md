@@ -17,14 +17,15 @@
 
 # Ideas for future topics
 
-- [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris)
-- Elixir
-- Erlang
-- [The Little Schemer](https://mitpress.mit.edu/books/little-schemer)
-- Racket
-  - [Realm of Racket](https://realmofracket.com/)
-  - [Beautiful Racket](https://beautifulracket.com/)
-- [Higher Order Perl](http://hop.perl.plover.com/)
+- Languages
+  - [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris)
+  - Elixir
+  - Erlang
+  - [The Little Schemer](https://mitpress.mit.edu/books/little-schemer)
+  - Racket
+    - [Realm of Racket](https://realmofracket.com/)
+    - [Beautiful Racket](https://beautifulracket.com/)
+  - [Higher Order Perl](http://hop.perl.plover.com/)
 - [[Papers We Love]]
 - [Mazes for Programmers](https://pragprog.com/book/jbmaze/mazes-for-programmers)
 - [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html)
