@@ -54,3 +54,4 @@
 - [Problems from A Sample of Brilliance](http://fermatslibrary.com/s/a-sample-of-brilliance)
 - [Recommended books from 37Signals](https://m.signalvnoise.com/the-basecamp-mba-reading-list-5d1e35f10052)
 - [How to Design Programs](http://www.htdp.org/)
+- [Building Git](https://shop.jcoglan.com/building-git/)
