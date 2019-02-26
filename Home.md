@@ -1,6 +1,6 @@
 # Current
 
-[[Radical Candor]]
+[[So You Want to Talk About Race]]
 
 # Things we've done
 
@@ -12,6 +12,8 @@
 - [[Learn You a Haskell for Great Good]]
 - [[Domain-Driven Design Distilled]]
 - [[Turn the Ship Around]]
+- [[Radical Candor]]
+- [[IBM and the Holocaust]]
 
 # Ideas for future topics
 
