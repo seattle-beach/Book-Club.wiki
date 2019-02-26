@@ -26,6 +26,9 @@
     - [Realm of Racket](https://realmofracket.com/)
     - [Beautiful Racket](https://beautifulracket.com/)
   - [Higher Order Perl](http://hop.perl.plover.com/)
+  - Haskell
+    - [Haskell Study Startup](https://github.com/sjsyrek/haskell-study-startup/)
+    - [Haskell Programming from First Principles](https://ileriseviye.wordpress.com/2017/01/01/one-year-with-haskell-programming-from-first-principles/)
 - [[Papers We Love]]
 - [Mazes for Programmers](https://pragprog.com/book/jbmaze/mazes-for-programmers)
 - [The Architecture of Open Source Applications](http://www.aosabook.org/en/index.html)
@@ -43,7 +46,6 @@
   - IoT
 - Security
   - XSS
-- [Haskell Study Startup](https://github.com/sjsyrek/haskell-study-startup/)
 - [Logic and Computation](https://cs.uwaterloo.ca/~plragde/245/index.html) using a proof assistant in Racket
 - Katas (coding)
   - [Pytudes](https://github.com/norvig/pytudes)
