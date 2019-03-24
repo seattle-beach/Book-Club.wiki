@@ -54,6 +54,7 @@
   - [Build Your Own Text Editor](http://viewsourcecode.org/snaptoken/kilo/)
   - [TDD Training](https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development)
   - [Advent of Code](http://adventofcode.com/)
+  - [Let's Build a Web Browser](http://pavpanchekha.com/blog/emberfox/intro.html)
 - [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://ece.uwaterloo.ca/~dwharder/NumericalAnalysis/02Numerics/Double/paper.pdf)
 - [Learning Rust With Entirely Too Many Linked Lists](http://cglab.ca/~abeinges/blah/too-many-lists/book/README.html)
 - [Problems from A Sample of Brilliance](http://fermatslibrary.com/s/a-sample-of-brilliance)
