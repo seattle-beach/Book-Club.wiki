@@ -56,6 +56,7 @@
   - [Advent of Code](http://adventofcode.com/)
   - [Let's Build a Web Browser](http://pavpanchekha.com/blog/emberfox/intro.html)
   - [Let's Build a Simple Database](https://cstack.github.io/db_tutorial/)
+  - [Building Git](https://shop.jcoglan.com/building-git/)
 - [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://ece.uwaterloo.ca/~dwharder/NumericalAnalysis/02Numerics/Double/paper.pdf)
 - [Learning Rust With Entirely Too Many Linked Lists](http://cglab.ca/~abeinges/blah/too-many-lists/book/README.html)
 - [Problems from A Sample of Brilliance](http://fermatslibrary.com/s/a-sample-of-brilliance)
